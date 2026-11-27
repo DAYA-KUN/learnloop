@@ -1,0 +1,13 @@
+{
+  "name": "learnloop",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI-powered interactive video learning platform",
+  "scripts": {
+    "api": "cd apps/api && .venv/Scripts/uvicorn app.main:app --reload --port 8000",
+    "web": "cd apps/web && npx next dev -p 3000",
+    "extension:build": "cd apps/extension && npm run build",
+    "install:web": "cd apps/web && npm install",
+    "install:extension": "cd apps/extension && npm install"
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+.next/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.env.local
+.DS_Store
+*.log
+.turbo/
+coverage/
+apps/api/learnloop.db
+apps/web/.next/
+apps/extension/dist/
